@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+<<<<<<< HEAD
+
+xsi:schemaLocation="
+http://www.springframework.org/schema/beans
+https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Course Bean -->
+    <bean id="course" class="com.klu.Course">
+        <constructor-arg value="Spring Framework"/>
+        <constructor-arg value="6"/>
+    </bean>
+
+    <!-- Student Bean -->
+    <bean id="student" class="com.klu.Student">
+
+        <!-- Constructor Injection -->
+        <constructor-arg value="101"/>
+        <constructor-arg value="ram"/>
+        <constructor-arg value="2026"/>
+
+        <!-- Setter Injection -->
+        <property name="course" ref="course"/>
+        <property name="email" value="ram@klu.edu"/>
+        <property name="phoneNumber" value="9876543210"/>
+
+    </bean>
+=======
+       xmlns:context="http://www.springframework.org/schema/context"
+
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd
+       http://www.springframework.org/schema/context
+       https://www.springframework.org/schema/context/spring-context.xsd">
+
+    <!-- Scan the package -->
+    <context:component-scan base-package="com.klu"/>
+>>>>>>> 184e5bd (first commit)
+
+</beans>
